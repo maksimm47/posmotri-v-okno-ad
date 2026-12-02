@@ -56,7 +56,7 @@ ol {
 .content {
   display: flex;
   flex-direction: row;
-  align-items: center;
+  align-items: flex-end;
   justify-content: center;
   gap: 30px;
 }
@@ -73,7 +73,7 @@ ol {
   flex-direction: column;
   justify-content: flex-end;
   width: 399px;
-  height: 450px;
+  height: 534px;
 }
 
 .content__details h1 {
@@ -84,7 +84,7 @@ ol {
   display: flex;
   flex-direction: column;
   gap: 30px;
-  height: 534px;
+  flex: 1;
   overflow-y: auto;
   overflow-x: hidden;
   position: relative;
@@ -133,6 +133,7 @@ ol {
   font-size: 18px;
   color: #fff;
   line-height: 100%;
+  margin-bottom: 5px;
 }
 
 .title {
@@ -188,6 +189,7 @@ ol {
 
 .search-form__fieldset {
   border: none;
+  min-inline-size: 0;
 }
 
 .search-form__label {
@@ -199,6 +201,7 @@ ol {
 }
 
 input {
+  font: inherit;
   border-top: 1px solid #fff;
   border-bottom: 1px solid #fff;
   border-left: none;
@@ -209,6 +212,8 @@ input {
 }
 
 .search-form__textfield {
+  flex-grow: 1;
+  min-width: 0;
   padding-top: 2.5px;
   padding-bottom: 2.5px;
 }
@@ -299,10 +304,6 @@ input:focus {
   outline-offset: 1px;
 }
 
-.search-form__fieldset-title {
-  margin-bottom: 5px;
-}
-
 .content__card-link_current:active {
   background-color: #545050;
 }
@@ -325,4 +326,8 @@ input:focus {
 
 .search-form__label:has(input[type="checkbox"]) {
   cursor: pointer;
+}
+
+.search-form__label:has(.search-form__textfield) {
+  width: 100%;
 }
