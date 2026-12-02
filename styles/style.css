@@ -245,3 +245,40 @@ input:focus {
 .search-form__label:has(input[type="checkbox"]:focus-visible){
   outline: 1px solid #fff;
 }
+
+.button {
+  padding-top: 6px;
+  padding-bottom: 6px;
+  font-family: 'Fira Sans Condensed', 'sans-serif';
+  font-weight: 700;
+  font-size: 18px;
+  background-color: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+}
+
+.search-form__submit-button {
+  align-self: center;
+}
+
+.more-button {
+  flex: 1;
+}
+
+.button:hover {
+  text-decoration: underline;
+}
+
+.button:active {
+  background-color: #545050;
+}
+
+.button:focus {
+  outline: none;
+}
+
+.button:focus-visible {
+  outline: 1px solid #fff;
+  outline-offset: 1px;
+}
+
